@@ -3,8 +3,24 @@
 <br><br>
 
 <div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=harleenkaur13&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=harleenkaur13&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+  <table>
+    <tr>
+      <td>
+        <img 
+          src="https://github-readme-stats.vercel.app/api?username=harleenkaur13&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&cache_seconds=1800"
+          height="170"
+          alt="GitHub stats"
+        />
+      </td>
+      <td>
+        <img 
+          src="https://github-readme-stats.vercel.app/api/top-langs/?username=harleenkaur13&layout=compact&langs_count=6&theme=dracula&exclude_repo=World-Happiness-Report-Analysis"
+          height="170"
+          alt="Top languages"
+        />
+      </td>
+    </tr>
+  </table>
 </div>
 
 <h4 align="left">Languages:</h4>
